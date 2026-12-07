@@ -6,7 +6,7 @@ The project classifies materials from raw FMCW radar ADC recordings and tests wh
 
 | Data set | Classes | Files | Content |
 |---|---|---|---|
-| porous | 6 | 209 | yellow cotton, black, orange sponge, thermacoal, white cushion, yellow sheet |
+| porous | 6 | 210 | yellow cotton, black, orange sponge, thermacoal, white cushion, yellow sheet |
 | metal | 8 | 280 | aluminium, copper, galvanised steel, iron, brass, plain carbon steel, stainless steel, zinc |
 
 Each file holds 512 frames x 128 chirps x 4 RX x 256 samples. Distances are 20 to 60 cm and angles 0, 15, 20 and 30 degrees left and right.
