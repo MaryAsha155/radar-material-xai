@@ -1,0 +1,8 @@
+Dataset: porous (209 files, chance level 0.17).
+- Grouped-CV accuracy with all range bins: 0.52; with active bins only: 0.47; with noise-only bins only: 0.44.
+- Recording time alone (1-NN on file time) predicts the material with accuracy 1.00.
+- Noise-only bins predict recording time with R2 = 0.20 (R2 = 0.15 within a block).
+- Spearman between mutual confusion and the time gap of two materials: 0.23.
+- Feature transplant: swapping the noise-only bins makes the model follow the donor material in 0.45 of cases, versus 0.37 for a size-matched random set of bins, 0.46 for the active bins and 1.00 for the whole profile.
+- Share of the original model's SHAP bin importance located in noise-only bins: 0.47.
+- Model trained without the noise bins (own noise level removed): test accuracy 0.39.

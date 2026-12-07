@@ -1,0 +1,229 @@
+model,method,metric,value
+RandomForest,SHAP,faith_deletion_gain,0.11723055555555556
+RandomForest,SHAP,faith_insertion_gain,0.1535961111111111
+RandomForest,SHAP,stability_seed,1.0
+RandomForest,SHAP,stability_noise,0.9776746366619785
+RandomForest,SHAP,randomization_rho,0.006658071573683392
+RandomForest,SHAP,sec_per_sample,0.004546594619750976
+RandomForest,SHAP,attention_on_noise_bins,0.46827962392380784
+RandomForest,LIME,faith_deletion_gain,0.08319444444444446
+RandomForest,LIME,faith_insertion_gain,0.09274611111111108
+RandomForest,LIME,stability_seed,0.5988084075636819
+RandomForest,LIME,stability_noise,0.9854860134396002
+RandomForest,LIME,randomization_rho,0.007987966869823407
+RandomForest,LIME,sec_per_sample,0.11563106377919515
+RandomForest,LIME,attention_on_noise_bins,0.4525248519455743
+RandomForest,Occlusion,faith_deletion_gain,0.12462777777777778
+RandomForest,Occlusion,faith_insertion_gain,0.17721555555555557
+RandomForest,Occlusion,stability_seed,1.0
+RandomForest,Occlusion,stability_noise,0.9611560403570241
+RandomForest,Occlusion,randomization_rho,0.015341574718483282
+RandomForest,Occlusion,sec_per_sample,0.13348133563995362
+RandomForest,Occlusion,attention_on_noise_bins,0.44089888919124787
+RandomForest,PermutationImp,faith_deletion_gain,-0.008044444444444465
+RandomForest,PermutationImp,faith_insertion_gain,-0.005478888888888922
+RandomForest,PermutationImp,stability_seed,0.927965307079231
+RandomForest,PermutationImp,stability_noise,1.0
+RandomForest,PermutationImp,randomization_rho,0.017346460384435068
+RandomForest,PermutationImp,sec_per_sample,1.1248893737792969
+RandomForest,PermutationImp,attention_on_noise_bins,0.33670537907628123
+RandomForest,Random (control),faith_deletion_gain,-0.005813888888888896
+RandomForest,Random (control),faith_insertion_gain,-0.006976111111111183
+RandomForest,Random (control),stability_seed,-0.011934677293327079
+RandomForest,Random (control),stability_noise,1.0
+RandomForest,Random (control),randomization_rho,1.0
+RandomForest,Random (control),sec_per_sample,3.918011983235677e-06
+RandomForest,Random (control),attention_on_noise_bins,0.3426536047097524
+ExtraTrees,SHAP,faith_deletion_gain,0.11497277777777776
+ExtraTrees,SHAP,faith_insertion_gain,0.15126333333333336
+ExtraTrees,SHAP,stability_seed,1.0
+ExtraTrees,SHAP,stability_noise,0.9829684325675888
+ExtraTrees,SHAP,randomization_rho,0.10238474761681512
+ExtraTrees,SHAP,sec_per_sample,0.012825107574462891
+ExtraTrees,SHAP,attention_on_noise_bins,0.448435046521766
+ExtraTrees,LIME,faith_deletion_gain,0.08055333333333334
+ExtraTrees,LIME,faith_insertion_gain,0.09443277777777781
+ExtraTrees,LIME,stability_seed,0.6171612751992499
+ExtraTrees,LIME,stability_noise,0.9855547741834662
+ExtraTrees,LIME,randomization_rho,0.07819034224097514
+ExtraTrees,LIME,sec_per_sample,0.1131691853205363
+ExtraTrees,LIME,attention_on_noise_bins,0.42996333237537315
+ExtraTrees,Occlusion,faith_deletion_gain,0.12016444444444441
+ExtraTrees,Occlusion,faith_insertion_gain,0.1726327777777778
+ExtraTrees,Occlusion,stability_seed,1.0
+ExtraTrees,Occlusion,stability_noise,0.961370723019243
+ExtraTrees,Occlusion,randomization_rho,0.14708313533804745
+ExtraTrees,Occlusion,sec_per_sample,0.13134028911590576
+ExtraTrees,Occlusion,attention_on_noise_bins,0.4096947524298398
+ExtraTrees,PermutationImp,faith_deletion_gain,0.02789222222222215
+ExtraTrees,PermutationImp,faith_insertion_gain,0.019696666666666696
+ExtraTrees,PermutationImp,stability_seed,0.9732536333802161
+ExtraTrees,PermutationImp,stability_noise,1.0
+ExtraTrees,PermutationImp,randomization_rho,0.10527426160337552
+ExtraTrees,PermutationImp,sec_per_sample,1.2312417189280191
+ExtraTrees,PermutationImp,attention_on_noise_bins,0.3762192834321356
+ExtraTrees,Random (control),faith_deletion_gain,-0.00608277777777777
+ExtraTrees,Random (control),faith_insertion_gain,-0.0017783333333333262
+ExtraTrees,Random (control),stability_seed,-0.011934677293327079
+ExtraTrees,Random (control),stability_noise,1.0
+ExtraTrees,Random (control),randomization_rho,1.0
+ExtraTrees,Random (control),sec_per_sample,3.6080678304036457e-06
+ExtraTrees,Random (control),attention_on_noise_bins,0.3426536047097524
+SVM-RBF,SHAP,faith_deletion_gain,0.04231456669643899
+SVM-RBF,SHAP,faith_insertion_gain,0.0427827706423034
+SVM-RBF,SHAP,stability_seed,0.3264388425350611
+SVM-RBF,SHAP,stability_noise,0.9604704420379904
+SVM-RBF,SHAP,randomization_rho,0.05062903130362744
+SVM-RBF,SHAP,sec_per_sample,0.07183094024658203
+SVM-RBF,SHAP,attention_on_noise_bins,0.24740700197077004
+SVM-RBF,LIME,faith_deletion_gain,0.06818321393267548
+SVM-RBF,LIME,faith_insertion_gain,0.08450717633084276
+SVM-RBF,LIME,stability_seed,0.6771769026410378
+SVM-RBF,LIME,stability_noise,0.9863416158774808
+SVM-RBF,LIME,randomization_rho,0.0035888420065635237
+SVM-RBF,LIME,sec_per_sample,0.06440309683481853
+SVM-RBF,LIME,attention_on_noise_bins,0.2980931427467702
+SVM-RBF,Occlusion,faith_deletion_gain,0.07999564006378684
+SVM-RBF,Occlusion,faith_insertion_gain,0.10713251346921693
+SVM-RBF,Occlusion,stability_seed,1.0
+SVM-RBF,Occlusion,stability_noise,0.9980481325207065
+SVM-RBF,Occlusion,randomization_rho,0.02379981247069855
+SVM-RBF,Occlusion,sec_per_sample,0.002195556958516439
+SVM-RBF,Occlusion,attention_on_noise_bins,0.2512976348871054
+SVM-RBF,PermutationImp,faith_deletion_gain,0.014475847184234614
+SVM-RBF,PermutationImp,faith_insertion_gain,0.01840107291708626
+SVM-RBF,PermutationImp,stability_seed,0.8996249413970933
+SVM-RBF,PermutationImp,stability_noise,1.0
+SVM-RBF,PermutationImp,randomization_rho,0.028832630098452893
+SVM-RBF,PermutationImp,sec_per_sample,0.06770692666371664
+SVM-RBF,PermutationImp,attention_on_noise_bins,0.25483536277242014
+SVM-RBF,Random (control),faith_deletion_gain,-0.009674562563361966
+SVM-RBF,Random (control),faith_insertion_gain,-0.009374347573198327
+SVM-RBF,Random (control),stability_seed,-0.011934677293327079
+SVM-RBF,Random (control),stability_noise,1.0
+SVM-RBF,Random (control),randomization_rho,1.0
+SVM-RBF,Random (control),sec_per_sample,3.441174825032552e-06
+SVM-RBF,Random (control),attention_on_noise_bins,0.3426536047097524
+LogReg,SHAP,faith_deletion_gain,0.28432640154727007
+LogReg,SHAP,faith_insertion_gain,0.4105039378180912
+LogReg,SHAP,stability_seed,0.35082726788567375
+LogReg,SHAP,stability_noise,0.9719728978046036
+LogReg,SHAP,randomization_rho,0.10436179655600922
+LogReg,SHAP,sec_per_sample,0.03503406047821045
+LogReg,SHAP,attention_on_noise_bins,0.17356056608590856
+LogReg,LIME,faith_deletion_gain,0.30387276799661733
+LogReg,LIME,faith_insertion_gain,0.5806383567384188
+LogReg,LIME,stability_seed,0.586932333177059
+LogReg,LIME,stability_noise,0.9841342397249571
+LogReg,LIME,randomization_rho,0.018544303797468353
+LogReg,LIME,sec_per_sample,0.04835869471232097
+LogReg,LIME,attention_on_noise_bins,0.2673628307525904
+LogReg,Occlusion,faith_deletion_gain,0.30874735128190084
+LogReg,Occlusion,faith_insertion_gain,0.593088643936716
+LogReg,Occlusion,stability_seed,1.0
+LogReg,Occlusion,stability_noise,0.9979403031723708
+LogReg,Occlusion,randomization_rho,0.040851695577433976
+LogReg,Occlusion,sec_per_sample,0.0009917974472045898
+LogReg,Occlusion,attention_on_noise_bins,0.18903419878569278
+LogReg,PermutationImp,faith_deletion_gain,0.0004999098179333528
+LogReg,PermutationImp,faith_insertion_gain,0.018522108728032338
+LogReg,PermutationImp,stability_seed,0.9240740740740743
+LogReg,PermutationImp,stability_noise,1.0
+LogReg,PermutationImp,randomization_rho,0.10804031879981242
+LogReg,PermutationImp,sec_per_sample,0.050623051325480145
+LogReg,PermutationImp,attention_on_noise_bins,0.18952196437864438
+LogReg,Random (control),faith_deletion_gain,-0.01755860179177826
+LogReg,Random (control),faith_insertion_gain,-0.024007599394415935
+LogReg,Random (control),stability_seed,-0.011934677293327079
+LogReg,Random (control),stability_noise,1.0
+LogReg,Random (control),randomization_rho,1.0
+LogReg,Random (control),sec_per_sample,3.274281819661458e-06
+LogReg,Random (control),attention_on_noise_bins,0.3426536047097524
+RandomForest,(model),planted_model_uses_bins_signal region,0.574074074074074
+RandomForest,SHAP,planted_precision_signal region,0.8333333333333334
+RandomForest,SHAP,planted_attention_signal region,0.5119008040848356
+RandomForest,LIME,planted_precision_signal region,0.8333333333333334
+RandomForest,LIME,planted_attention_signal region,0.3605494156675246
+RandomForest,Occlusion,planted_precision_signal region,0.8333333333333334
+RandomForest,Occlusion,planted_attention_signal region,0.4557048213529888
+RandomForest,PermutationImp,planted_precision_signal region,1.0
+RandomForest,PermutationImp,planted_attention_signal region,0.7292586987350649
+RandomForest,Random (control),planted_precision_signal region,0.0
+RandomForest,Random (control),planted_attention_signal region,0.07546206777794447
+ExtraTrees,(model),planted_model_uses_bins_signal region,0.4629629629629629
+ExtraTrees,SHAP,planted_precision_signal region,1.0
+ExtraTrees,SHAP,planted_attention_signal region,0.4505393517301544
+ExtraTrees,LIME,planted_precision_signal region,1.0
+ExtraTrees,LIME,planted_attention_signal region,0.37105510942963654
+ExtraTrees,Occlusion,planted_precision_signal region,0.8333333333333334
+ExtraTrees,Occlusion,planted_attention_signal region,0.369141511550175
+ExtraTrees,PermutationImp,planted_precision_signal region,1.0
+ExtraTrees,PermutationImp,planted_attention_signal region,0.6409562337923442
+ExtraTrees,Random (control),planted_precision_signal region,0.0
+ExtraTrees,Random (control),planted_attention_signal region,0.07546206777794447
+SVM-RBF,(model),planted_model_uses_bins_signal region,0.3148148148148148
+SVM-RBF,SHAP,planted_precision_signal region,1.0
+SVM-RBF,SHAP,planted_attention_signal region,0.4956884401462911
+SVM-RBF,LIME,planted_precision_signal region,0.8333333333333334
+SVM-RBF,LIME,planted_attention_signal region,0.255911245686601
+SVM-RBF,Occlusion,planted_precision_signal region,1.0
+SVM-RBF,Occlusion,planted_attention_signal region,0.3193188509383963
+SVM-RBF,PermutationImp,planted_precision_signal region,1.0
+SVM-RBF,PermutationImp,planted_attention_signal region,0.7177048450839221
+SVM-RBF,Random (control),planted_precision_signal region,0.0
+SVM-RBF,Random (control),planted_attention_signal region,0.07546206777794447
+LogReg,(model),planted_model_uses_bins_signal region,0.6851851851851852
+LogReg,SHAP,planted_precision_signal region,1.0
+LogReg,SHAP,planted_attention_signal region,0.6907379593901299
+LogReg,LIME,planted_precision_signal region,1.0
+LogReg,LIME,planted_attention_signal region,0.2918080703910139
+LogReg,Occlusion,planted_precision_signal region,1.0
+LogReg,Occlusion,planted_attention_signal region,0.5153768618415229
+LogReg,PermutationImp,planted_precision_signal region,0.8333333333333334
+LogReg,PermutationImp,planted_attention_signal region,0.8320995219620564
+LogReg,Random (control),planted_precision_signal region,0.0
+LogReg,Random (control),planted_attention_signal region,0.07546206777794447
+RandomForest,(model),planted_model_uses_bins_noise region,0.7037037037037037
+RandomForest,SHAP,planted_precision_noise region,1.0
+RandomForest,SHAP,planted_attention_noise region,0.6015947830752734
+RandomForest,LIME,planted_precision_noise region,1.0
+RandomForest,LIME,planted_attention_noise region,0.4278092126067513
+RandomForest,Occlusion,planted_precision_noise region,1.0
+RandomForest,Occlusion,planted_attention_noise region,0.572666445978434
+RandomForest,PermutationImp,planted_precision_noise region,1.0
+RandomForest,PermutationImp,planted_attention_noise region,0.7702788905455795
+RandomForest,Random (control),planted_precision_noise region,0.0
+RandomForest,Random (control),planted_attention_noise region,0.07197276475909083
+ExtraTrees,(model),planted_model_uses_bins_noise region,0.7407407407407408
+ExtraTrees,SHAP,planted_precision_noise region,1.0
+ExtraTrees,SHAP,planted_attention_noise region,0.559940663510373
+ExtraTrees,LIME,planted_precision_noise region,1.0
+ExtraTrees,LIME,planted_attention_noise region,0.42747299562333535
+ExtraTrees,Occlusion,planted_precision_noise region,1.0
+ExtraTrees,Occlusion,planted_attention_noise region,0.5062070380633811
+ExtraTrees,PermutationImp,planted_precision_noise region,1.0
+ExtraTrees,PermutationImp,planted_attention_noise region,0.687874037904795
+ExtraTrees,Random (control),planted_precision_noise region,0.0
+ExtraTrees,Random (control),planted_attention_noise region,0.07197276475909083
+SVM-RBF,(model),planted_model_uses_bins_noise region,0.3333333333333333
+SVM-RBF,SHAP,planted_precision_noise region,0.8333333333333334
+SVM-RBF,SHAP,planted_attention_noise region,0.5060399080592984
+SVM-RBF,LIME,planted_precision_noise region,0.8333333333333334
+SVM-RBF,LIME,planted_attention_noise region,0.2606944792301234
+SVM-RBF,Occlusion,planted_precision_noise region,0.8333333333333334
+SVM-RBF,Occlusion,planted_attention_noise region,0.3169616389747035
+SVM-RBF,PermutationImp,planted_precision_noise region,1.0
+SVM-RBF,PermutationImp,planted_attention_noise region,0.7184838379139147
+SVM-RBF,Random (control),planted_precision_noise region,0.0
+SVM-RBF,Random (control),planted_attention_noise region,0.07197276475909083
+LogReg,(model),planted_model_uses_bins_noise region,0.6851851851851851
+LogReg,SHAP,planted_precision_noise region,1.0
+LogReg,SHAP,planted_attention_noise region,0.7254338921586083
+LogReg,LIME,planted_precision_noise region,1.0
+LogReg,LIME,planted_attention_noise region,0.30716287722375957
+LogReg,Occlusion,planted_precision_noise region,1.0
+LogReg,Occlusion,planted_attention_noise region,0.553819653329849
+LogReg,PermutationImp,planted_precision_noise region,0.8333333333333334
+LogReg,PermutationImp,planted_attention_noise region,0.844518619678515
+LogReg,Random (control),planted_precision_noise region,0.0
+LogReg,Random (control),planted_attention_noise region,0.07197276475909083

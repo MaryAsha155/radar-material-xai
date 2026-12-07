@@ -1,0 +1,72 @@
+stage,check,status,detail
+A,files found,PASS,"209 files, 6 materials"
+A,filenames parse,PASS,0 unparsable []
+A,class balance,PASS,min 34 / max 35 files per material
+A,file size divisible by chirp size,PASS,all files hold a whole number of chirps
+A,file sizes uniform,PASS,1 distinct sizes (256-256 MB)
+A,complete distance x angle grid per material,WARN,missing: {'white cushion': 1}
+A,duplicate files,PASS,none
+A,no all-zero data,PASS,
+A,ADC saturation,PASS,max fraction of samples at the peak value = 0.00000 (heuristic)
+A,RX channel balance,WARN,max RX power spread = 6.5 dB (large = dead RX or wrong layout)
+A,dropped-data check (zero fraction per file),WARN,"20 files have >0.015 exact zeros (e.g. 20cm30deg l.bin: 0.022); inspect them, drop them, or mention it in Limitations"
+A,configured layout / RX count plausible,PASS,"configured peakiness 45.6 dB vs best alternative with the same N_SAMPLES 47.7 dB (layout=interleaved, n_rx=2); heuristic only"
+A,profile mirror symmetry (about the strongest bin),INFO,Spearman between bins left and right of bin 64: 1.00; values near 1 suggest the I/Q parsing may treat real-valued data as complex (ask your supervisor for the exact data format)
+A,useful range found,PASS,"bins 0..82 (peak at bin 63, noise floor 41.2 dB)"
+A,noise region excludes useful bins,PASS,"useful range ends at 83, noise region starts at 96"
+A,peak bin tracks distance,WARN,"median Spearman(distance, peak bin) = -0.13; low values mean the strongest return is not the target (clutter / wrong parameters)"
+A,shortcut: noise-floor bins,WARN,"accuracy 0.48 vs useful bins 0.53 (chance 0.17); a shortcut FAIL means recording conditions predict the material, not that the model uses only them (see Parts G and H)"
+A,shortcut: near bins 0-2,PASS,"accuracy 0.20 vs useful bins 0.53 (chance 0.17); a shortcut FAIL means recording conditions predict the material, not that the model uses only them (see Parts G and H)"
+A,shortcut: noise-floor level (1 number),PASS,"accuracy 0.21 vs useful bins 0.53 (chance 0.17); a shortcut FAIL means recording conditions predict the material, not that the model uses only them (see Parts G and H)"
+A,noise floor equal across materials,PASS,"ANOVA p=0.00297, eta^2=0.08 (high eta^2 = material is confounded with recording conditions)"
+A,permutation test,PASS,accuracy 0.55 vs shuffled-label mean 0.17 (p=0.032)
+A,no pose leakage between train and test,PASS,
+A,all classes in every fold,PASS,
+A,generalises to unseen distances,PASS,pose-CV 0.53 vs leave-one-distance-out 0.45
+A,leave-one-session-out,INFO,"no SESSION_FILE given; if materials were recorded in different sessions, session and material are confounded"
+B,distance dependence of peak level,PASS,Spearman 0.15; estimated n = -0.18
+C,model beats majority baseline (grouped CV),PASS,"0.55 +/- 0.05 vs baseline 0.17; if WARN, explanations describe a weak model"
+C,empty-scene control,INFO,no EMPTY_CONTROL_PATH / EMPTY_SCENE_PATH given; record an empty scene and set one of them
+D,SHAP additivity (base + sum = predicted probability),PASS,max error 3.89e-16
+D,SHAP stability (top-10 features across seeds),PASS,mean Jaccard 0.52
+D,SHAP stability (top-3 bands across seeds),PASS,mean Jaccard 1.00 (bands are usually more stable than single bins)
+D,deletion test,PASS,masking top-10: 0.39 vs random-10: 0.46
+D,physical check: SHAP importance sits near each file's peak,WARN,6% of bin importance within +-3 bins of the peak vs 8% expected if uniform (enrichment 0.69x; need >= 1.5x)
+E,LIME local fidelity,WARN,median surrogate R^2 = 0.26 (low = explanation is unreliable for this model)
+E,LIME deletion test,PASS,masking top-10 LIME features: 0.42 vs random 0.52 (SHAP-top: 0.42)
+E,physical check: LIME importance sits near each file's peak,WARN,6% within +-3 bins vs 8% uniform (enrichment 0.67x)
+E,LIME stability (top-10 across 5 seeds),PASS,mean Jaccard 0.79
+E,SHAP vs LIME agreement (global ranking),PASS,Spearman 0.92
+E,SHAP vs LIME agreement (per file),PASS,mean Spearman 0.64
+F,no pose leakage in CNN split,PASS,same split as the random forest
+F,CNN beats majority baseline,WARN,"frame acc 0.29, file acc 0.30 vs baseline 0.17 (WARN = heatmaps explain a weak model)"
+F,Grad-CAM vs SHAP along range,WARN,mean Spearman across classes 0.02 (the two models need not agree exactly)
+F,physical check: Grad-CAM importance sits near each file's peak,WARN,11% within +-3 bins vs 8% uniform (enrichment 1.35x)
+F,Grad-CAM stability across CNN seeds,PASS,mean Spearman of class-average CAM along range vs the main model: 0.69 over 2 extra seeds (only the seed changes; the train/test split is fixed)
+F,Grad-CAM depends on learned weights,PASS,similarity after full randomisation 0.00 (should be low)
+F,Grad-CAM deletion test,PASS,at 10%: CAM region drop 0.075 vs random 0.006
+F,Grad-CAM is class-specific,PASS,"similarity between true-class CAM and other-class CAM = -0.05 (near 1 = heatmap shows generic energy, not class evidence)"
+F,1-D CNN beats majority baseline,WARN,test accuracy 0.30 vs chance 0.17 (random forest on the same split: 0.46)
+F,1-D Grad-CAM deletion test,WARN,"probability drop 0.210 (CAM bins) vs 0.191 (random bins); 95% CI of the difference [-0.045, 0.087]"
+F,1-D Grad-CAM agrees with SHAP along range,INFO,"mean per-file Spearman 0.14 (random forest SHAP, |SHAP| averaged over classes)"
+F,1-D Grad-CAM changes when the weights are randomized,PASS,similarity between trained and untrained-network heatmaps 0.26 (near 1 = heatmap does not depend on what was learned)
+G,noise-only bins can predict the material,WARN,quiet-bin accuracy 0.44 vs chance 0.17 (above chance = recording-condition shortcut)
+G,noise level is file-specific,WARN,between-file std is 4.5x the within-file std (large = each recording has its own noise level)
+G,noise level differs between materials,PASS,"spread of material means is 0.5x the typical file-to-file spread within a material (large = materials differ in noise level, a recording-condition signature)"
+G,some bins respond to distance,WARN,0 bins with |Spearman| > 0.6 (none = no echo that scales with distance was found)
+G,reduced (no-noise) model beats baseline,PASS,test accuracy 0.50 vs chance 0.17
+G,original model's SHAP importance in noise-only bins,WARN,47% of bin importance
+H,range bins respond to the angle inside groups (session-robust),PASS,"max |corr| 0.89 vs 95% null threshold 0.61; 139 of 640 cells above it; strongest bins [0, 24, 26, 125]"
+H,"angle effect is left-right symmetric (physical, not order drift)",PASS,"asymmetry as share of the 0-to-30 degree swing: bins 0-2: 0%, bins 20-39: 11% (above 25% = a recording-order effect may be mixed in)"
+H,angle drop is explained by reflectivity,INFO,"b0-2: rho(level, drop)=+0.94, residual eta^2=0.23; b20-39: rho(level, drop)=+1.00, residual eta^2=0.20 (high rho and low residual eta^2 = the drop mostly measures how strongly the material reflects, not an independent fingerprint; n = number of materials, so p-values are rough)"
+H,angle features classify at an unseen distance,INFO,"drop only: 0.23, level at 0 deg only: 0.23, drop + level: 0.23 (chance 0.17; very few rows, so treat as descriptive)"
+J,classifiers beat the majority baseline,PASS,best tuned model ExtraTrees: 0.58 vs chance 0.17
+J,"tuning helps (tuned minus default, mean over models)",INFO,+0.016
+J,[all] SHAP,PASS,"12 PASS, 0 FAIL, 0 inconclusive of 12 tests (vs Random control)"
+J,[all] SHAP (band),PASS,"12 PASS, 0 FAIL, 0 inconclusive of 12 tests (vs Random control)"
+J,[all] LIME,PASS,"12 PASS, 0 FAIL, 0 inconclusive of 12 tests (vs Random control)"
+J,[all] Occlusion,PASS,"12 PASS, 0 FAIL, 0 inconclusive of 12 tests (vs Random control)"
+J,[all] Occlusion (band),PASS,"12 PASS, 0 FAIL, 0 inconclusive of 12 tests (vs Random control)"
+J,[all] PermutationImp (global),PASS,"11 PASS, 0 FAIL, 0 inconclusive of 11 tests (vs Random control)"
+J,attention on noise-only bins (real minus shuffled-label model),INFO,"mean +0.12; uniform expectation 0.33; real 0.31, null 0.19"
+END,completeness of outputs,PASS,"0 expected outputs missing, parts without checks: [] (F is missing without PyTorch; some figures are skipped by design in some modes)"

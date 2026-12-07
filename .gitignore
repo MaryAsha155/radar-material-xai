@@ -1,0 +1,7 @@
+porous/
+metal/
+cache/
+cache_metal/
+*.zip
+*.npz
+.ipynb_checkpoints/

@@ -1,0 +1,1370 @@
+[
+ {
+  "model": "RandomForest",
+  "method": "SHAP",
+  "metric": "faith_deletion_gain",
+  "value": 0.11723055555555556
+ },
+ {
+  "model": "RandomForest",
+  "method": "SHAP",
+  "metric": "faith_insertion_gain",
+  "value": 0.1535961111111111
+ },
+ {
+  "model": "RandomForest",
+  "method": "SHAP",
+  "metric": "stability_seed",
+  "value": 1.0
+ },
+ {
+  "model": "RandomForest",
+  "method": "SHAP",
+  "metric": "stability_noise",
+  "value": 0.9776746366619785
+ },
+ {
+  "model": "RandomForest",
+  "method": "SHAP",
+  "metric": "randomization_rho",
+  "value": 0.006658071573683392
+ },
+ {
+  "model": "RandomForest",
+  "method": "SHAP",
+  "metric": "sec_per_sample",
+  "value": 0.004546594619750976
+ },
+ {
+  "model": "RandomForest",
+  "method": "SHAP",
+  "metric": "attention_on_noise_bins",
+  "value": 0.46827962392380784
+ },
+ {
+  "model": "RandomForest",
+  "method": "LIME",
+  "metric": "faith_deletion_gain",
+  "value": 0.08319444444444446
+ },
+ {
+  "model": "RandomForest",
+  "method": "LIME",
+  "metric": "faith_insertion_gain",
+  "value": 0.09274611111111108
+ },
+ {
+  "model": "RandomForest",
+  "method": "LIME",
+  "metric": "stability_seed",
+  "value": 0.5988084075636819
+ },
+ {
+  "model": "RandomForest",
+  "method": "LIME",
+  "metric": "stability_noise",
+  "value": 0.9854860134396002
+ },
+ {
+  "model": "RandomForest",
+  "method": "LIME",
+  "metric": "randomization_rho",
+  "value": 0.007987966869823407
+ },
+ {
+  "model": "RandomForest",
+  "method": "LIME",
+  "metric": "sec_per_sample",
+  "value": 0.11563106377919515
+ },
+ {
+  "model": "RandomForest",
+  "method": "LIME",
+  "metric": "attention_on_noise_bins",
+  "value": 0.4525248519455743
+ },
+ {
+  "model": "RandomForest",
+  "method": "Occlusion",
+  "metric": "faith_deletion_gain",
+  "value": 0.12462777777777778
+ },
+ {
+  "model": "RandomForest",
+  "method": "Occlusion",
+  "metric": "faith_insertion_gain",
+  "value": 0.17721555555555557
+ },
+ {
+  "model": "RandomForest",
+  "method": "Occlusion",
+  "metric": "stability_seed",
+  "value": 1.0
+ },
+ {
+  "model": "RandomForest",
+  "method": "Occlusion",
+  "metric": "stability_noise",
+  "value": 0.9611560403570241
+ },
+ {
+  "model": "RandomForest",
+  "method": "Occlusion",
+  "metric": "randomization_rho",
+  "value": 0.015341574718483282
+ },
+ {
+  "model": "RandomForest",
+  "method": "Occlusion",
+  "metric": "sec_per_sample",
+  "value": 0.13348133563995362
+ },
+ {
+  "model": "RandomForest",
+  "method": "Occlusion",
+  "metric": "attention_on_noise_bins",
+  "value": 0.44089888919124787
+ },
+ {
+  "model": "RandomForest",
+  "method": "PermutationImp",
+  "metric": "faith_deletion_gain",
+  "value": -0.008044444444444465
+ },
+ {
+  "model": "RandomForest",
+  "method": "PermutationImp",
+  "metric": "faith_insertion_gain",
+  "value": -0.005478888888888922
+ },
+ {
+  "model": "RandomForest",
+  "method": "PermutationImp",
+  "metric": "stability_seed",
+  "value": 0.927965307079231
+ },
+ {
+  "model": "RandomForest",
+  "method": "PermutationImp",
+  "metric": "stability_noise",
+  "value": 1.0
+ },
+ {
+  "model": "RandomForest",
+  "method": "PermutationImp",
+  "metric": "randomization_rho",
+  "value": 0.017346460384435068
+ },
+ {
+  "model": "RandomForest",
+  "method": "PermutationImp",
+  "metric": "sec_per_sample",
+  "value": 1.1248893737792969
+ },
+ {
+  "model": "RandomForest",
+  "method": "PermutationImp",
+  "metric": "attention_on_noise_bins",
+  "value": 0.33670537907628123
+ },
+ {
+  "model": "RandomForest",
+  "method": "Random (control)",
+  "metric": "faith_deletion_gain",
+  "value": -0.005813888888888896
+ },
+ {
+  "model": "RandomForest",
+  "method": "Random (control)",
+  "metric": "faith_insertion_gain",
+  "value": -0.006976111111111183
+ },
+ {
+  "model": "RandomForest",
+  "method": "Random (control)",
+  "metric": "stability_seed",
+  "value": -0.011934677293327079
+ },
+ {
+  "model": "RandomForest",
+  "method": "Random (control)",
+  "metric": "stability_noise",
+  "value": 1.0
+ },
+ {
+  "model": "RandomForest",
+  "method": "Random (control)",
+  "metric": "randomization_rho",
+  "value": 1.0
+ },
+ {
+  "model": "RandomForest",
+  "method": "Random (control)",
+  "metric": "sec_per_sample",
+  "value": 3.918011983235677e-06
+ },
+ {
+  "model": "RandomForest",
+  "method": "Random (control)",
+  "metric": "attention_on_noise_bins",
+  "value": 0.3426536047097524
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "SHAP",
+  "metric": "faith_deletion_gain",
+  "value": 0.11497277777777776
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "SHAP",
+  "metric": "faith_insertion_gain",
+  "value": 0.15126333333333336
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "SHAP",
+  "metric": "stability_seed",
+  "value": 1.0
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "SHAP",
+  "metric": "stability_noise",
+  "value": 0.9829684325675888
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "SHAP",
+  "metric": "randomization_rho",
+  "value": 0.10238474761681512
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "SHAP",
+  "metric": "sec_per_sample",
+  "value": 0.012825107574462891
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "SHAP",
+  "metric": "attention_on_noise_bins",
+  "value": 0.448435046521766
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "LIME",
+  "metric": "faith_deletion_gain",
+  "value": 0.08055333333333334
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "LIME",
+  "metric": "faith_insertion_gain",
+  "value": 0.09443277777777781
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "LIME",
+  "metric": "stability_seed",
+  "value": 0.6171612751992499
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "LIME",
+  "metric": "stability_noise",
+  "value": 0.9855547741834662
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "LIME",
+  "metric": "randomization_rho",
+  "value": 0.07819034224097514
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "LIME",
+  "metric": "sec_per_sample",
+  "value": 0.1131691853205363
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "LIME",
+  "metric": "attention_on_noise_bins",
+  "value": 0.42996333237537315
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Occlusion",
+  "metric": "faith_deletion_gain",
+  "value": 0.12016444444444441
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Occlusion",
+  "metric": "faith_insertion_gain",
+  "value": 0.1726327777777778
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Occlusion",
+  "metric": "stability_seed",
+  "value": 1.0
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Occlusion",
+  "metric": "stability_noise",
+  "value": 0.961370723019243
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Occlusion",
+  "metric": "randomization_rho",
+  "value": 0.14708313533804745
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Occlusion",
+  "metric": "sec_per_sample",
+  "value": 0.13134028911590576
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Occlusion",
+  "metric": "attention_on_noise_bins",
+  "value": 0.4096947524298398
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "PermutationImp",
+  "metric": "faith_deletion_gain",
+  "value": 0.02789222222222215
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "PermutationImp",
+  "metric": "faith_insertion_gain",
+  "value": 0.019696666666666696
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "PermutationImp",
+  "metric": "stability_seed",
+  "value": 0.9732536333802161
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "PermutationImp",
+  "metric": "stability_noise",
+  "value": 1.0
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "PermutationImp",
+  "metric": "randomization_rho",
+  "value": 0.10527426160337552
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "PermutationImp",
+  "metric": "sec_per_sample",
+  "value": 1.2312417189280191
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "PermutationImp",
+  "metric": "attention_on_noise_bins",
+  "value": 0.3762192834321356
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Random (control)",
+  "metric": "faith_deletion_gain",
+  "value": -0.00608277777777777
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Random (control)",
+  "metric": "faith_insertion_gain",
+  "value": -0.0017783333333333262
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Random (control)",
+  "metric": "stability_seed",
+  "value": -0.011934677293327079
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Random (control)",
+  "metric": "stability_noise",
+  "value": 1.0
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Random (control)",
+  "metric": "randomization_rho",
+  "value": 1.0
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Random (control)",
+  "metric": "sec_per_sample",
+  "value": 3.6080678304036457e-06
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Random (control)",
+  "metric": "attention_on_noise_bins",
+  "value": 0.3426536047097524
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "SHAP",
+  "metric": "faith_deletion_gain",
+  "value": 0.04231456669643899
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "SHAP",
+  "metric": "faith_insertion_gain",
+  "value": 0.0427827706423034
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "SHAP",
+  "metric": "stability_seed",
+  "value": 0.3264388425350611
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "SHAP",
+  "metric": "stability_noise",
+  "value": 0.9604704420379904
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "SHAP",
+  "metric": "randomization_rho",
+  "value": 0.05062903130362744
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "SHAP",
+  "metric": "sec_per_sample",
+  "value": 0.07183094024658203
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "SHAP",
+  "metric": "attention_on_noise_bins",
+  "value": 0.24740700197077004
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "LIME",
+  "metric": "faith_deletion_gain",
+  "value": 0.06818321393267548
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "LIME",
+  "metric": "faith_insertion_gain",
+  "value": 0.08450717633084276
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "LIME",
+  "metric": "stability_seed",
+  "value": 0.6771769026410378
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "LIME",
+  "metric": "stability_noise",
+  "value": 0.9863416158774808
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "LIME",
+  "metric": "randomization_rho",
+  "value": 0.0035888420065635237
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "LIME",
+  "metric": "sec_per_sample",
+  "value": 0.06440309683481853
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "LIME",
+  "metric": "attention_on_noise_bins",
+  "value": 0.2980931427467702
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Occlusion",
+  "metric": "faith_deletion_gain",
+  "value": 0.07999564006378684
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Occlusion",
+  "metric": "faith_insertion_gain",
+  "value": 0.10713251346921693
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Occlusion",
+  "metric": "stability_seed",
+  "value": 1.0
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Occlusion",
+  "metric": "stability_noise",
+  "value": 0.9980481325207065
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Occlusion",
+  "metric": "randomization_rho",
+  "value": 0.02379981247069855
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Occlusion",
+  "metric": "sec_per_sample",
+  "value": 0.002195556958516439
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Occlusion",
+  "metric": "attention_on_noise_bins",
+  "value": 0.2512976348871054
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "PermutationImp",
+  "metric": "faith_deletion_gain",
+  "value": 0.014475847184234614
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "PermutationImp",
+  "metric": "faith_insertion_gain",
+  "value": 0.01840107291708626
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "PermutationImp",
+  "metric": "stability_seed",
+  "value": 0.8996249413970933
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "PermutationImp",
+  "metric": "stability_noise",
+  "value": 1.0
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "PermutationImp",
+  "metric": "randomization_rho",
+  "value": 0.028832630098452893
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "PermutationImp",
+  "metric": "sec_per_sample",
+  "value": 0.06770692666371664
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "PermutationImp",
+  "metric": "attention_on_noise_bins",
+  "value": 0.25483536277242014
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Random (control)",
+  "metric": "faith_deletion_gain",
+  "value": -0.009674562563361966
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Random (control)",
+  "metric": "faith_insertion_gain",
+  "value": -0.009374347573198327
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Random (control)",
+  "metric": "stability_seed",
+  "value": -0.011934677293327079
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Random (control)",
+  "metric": "stability_noise",
+  "value": 1.0
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Random (control)",
+  "metric": "randomization_rho",
+  "value": 1.0
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Random (control)",
+  "metric": "sec_per_sample",
+  "value": 3.441174825032552e-06
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Random (control)",
+  "metric": "attention_on_noise_bins",
+  "value": 0.3426536047097524
+ },
+ {
+  "model": "LogReg",
+  "method": "SHAP",
+  "metric": "faith_deletion_gain",
+  "value": 0.28432640154727007
+ },
+ {
+  "model": "LogReg",
+  "method": "SHAP",
+  "metric": "faith_insertion_gain",
+  "value": 0.4105039378180912
+ },
+ {
+  "model": "LogReg",
+  "method": "SHAP",
+  "metric": "stability_seed",
+  "value": 0.35082726788567375
+ },
+ {
+  "model": "LogReg",
+  "method": "SHAP",
+  "metric": "stability_noise",
+  "value": 0.9719728978046036
+ },
+ {
+  "model": "LogReg",
+  "method": "SHAP",
+  "metric": "randomization_rho",
+  "value": 0.10436179655600922
+ },
+ {
+  "model": "LogReg",
+  "method": "SHAP",
+  "metric": "sec_per_sample",
+  "value": 0.03503406047821045
+ },
+ {
+  "model": "LogReg",
+  "method": "SHAP",
+  "metric": "attention_on_noise_bins",
+  "value": 0.17356056608590856
+ },
+ {
+  "model": "LogReg",
+  "method": "LIME",
+  "metric": "faith_deletion_gain",
+  "value": 0.30387276799661733
+ },
+ {
+  "model": "LogReg",
+  "method": "LIME",
+  "metric": "faith_insertion_gain",
+  "value": 0.5806383567384188
+ },
+ {
+  "model": "LogReg",
+  "method": "LIME",
+  "metric": "stability_seed",
+  "value": 0.586932333177059
+ },
+ {
+  "model": "LogReg",
+  "method": "LIME",
+  "metric": "stability_noise",
+  "value": 0.9841342397249571
+ },
+ {
+  "model": "LogReg",
+  "method": "LIME",
+  "metric": "randomization_rho",
+  "value": 0.018544303797468353
+ },
+ {
+  "model": "LogReg",
+  "method": "LIME",
+  "metric": "sec_per_sample",
+  "value": 0.04835869471232097
+ },
+ {
+  "model": "LogReg",
+  "method": "LIME",
+  "metric": "attention_on_noise_bins",
+  "value": 0.2673628307525904
+ },
+ {
+  "model": "LogReg",
+  "method": "Occlusion",
+  "metric": "faith_deletion_gain",
+  "value": 0.30874735128190084
+ },
+ {
+  "model": "LogReg",
+  "method": "Occlusion",
+  "metric": "faith_insertion_gain",
+  "value": 0.593088643936716
+ },
+ {
+  "model": "LogReg",
+  "method": "Occlusion",
+  "metric": "stability_seed",
+  "value": 1.0
+ },
+ {
+  "model": "LogReg",
+  "method": "Occlusion",
+  "metric": "stability_noise",
+  "value": 0.9979403031723708
+ },
+ {
+  "model": "LogReg",
+  "method": "Occlusion",
+  "metric": "randomization_rho",
+  "value": 0.040851695577433976
+ },
+ {
+  "model": "LogReg",
+  "method": "Occlusion",
+  "metric": "sec_per_sample",
+  "value": 0.0009917974472045898
+ },
+ {
+  "model": "LogReg",
+  "method": "Occlusion",
+  "metric": "attention_on_noise_bins",
+  "value": 0.18903419878569278
+ },
+ {
+  "model": "LogReg",
+  "method": "PermutationImp",
+  "metric": "faith_deletion_gain",
+  "value": 0.0004999098179333528
+ },
+ {
+  "model": "LogReg",
+  "method": "PermutationImp",
+  "metric": "faith_insertion_gain",
+  "value": 0.018522108728032338
+ },
+ {
+  "model": "LogReg",
+  "method": "PermutationImp",
+  "metric": "stability_seed",
+  "value": 0.9240740740740743
+ },
+ {
+  "model": "LogReg",
+  "method": "PermutationImp",
+  "metric": "stability_noise",
+  "value": 1.0
+ },
+ {
+  "model": "LogReg",
+  "method": "PermutationImp",
+  "metric": "randomization_rho",
+  "value": 0.10804031879981242
+ },
+ {
+  "model": "LogReg",
+  "method": "PermutationImp",
+  "metric": "sec_per_sample",
+  "value": 0.050623051325480145
+ },
+ {
+  "model": "LogReg",
+  "method": "PermutationImp",
+  "metric": "attention_on_noise_bins",
+  "value": 0.18952196437864438
+ },
+ {
+  "model": "LogReg",
+  "method": "Random (control)",
+  "metric": "faith_deletion_gain",
+  "value": -0.01755860179177826
+ },
+ {
+  "model": "LogReg",
+  "method": "Random (control)",
+  "metric": "faith_insertion_gain",
+  "value": -0.024007599394415935
+ },
+ {
+  "model": "LogReg",
+  "method": "Random (control)",
+  "metric": "stability_seed",
+  "value": -0.011934677293327079
+ },
+ {
+  "model": "LogReg",
+  "method": "Random (control)",
+  "metric": "stability_noise",
+  "value": 1.0
+ },
+ {
+  "model": "LogReg",
+  "method": "Random (control)",
+  "metric": "randomization_rho",
+  "value": 1.0
+ },
+ {
+  "model": "LogReg",
+  "method": "Random (control)",
+  "metric": "sec_per_sample",
+  "value": 3.274281819661458e-06
+ },
+ {
+  "model": "LogReg",
+  "method": "Random (control)",
+  "metric": "attention_on_noise_bins",
+  "value": 0.3426536047097524
+ },
+ {
+  "model": "RandomForest",
+  "method": "(model)",
+  "metric": "planted_model_uses_bins_signal region",
+  "value": 0.574074074074074
+ },
+ {
+  "model": "RandomForest",
+  "method": "SHAP",
+  "metric": "planted_precision_signal region",
+  "value": 0.8333333333333334
+ },
+ {
+  "model": "RandomForest",
+  "method": "SHAP",
+  "metric": "planted_attention_signal region",
+  "value": 0.5119008040848356
+ },
+ {
+  "model": "RandomForest",
+  "method": "LIME",
+  "metric": "planted_precision_signal region",
+  "value": 0.8333333333333334
+ },
+ {
+  "model": "RandomForest",
+  "method": "LIME",
+  "metric": "planted_attention_signal region",
+  "value": 0.3605494156675246
+ },
+ {
+  "model": "RandomForest",
+  "method": "Occlusion",
+  "metric": "planted_precision_signal region",
+  "value": 0.8333333333333334
+ },
+ {
+  "model": "RandomForest",
+  "method": "Occlusion",
+  "metric": "planted_attention_signal region",
+  "value": 0.4557048213529888
+ },
+ {
+  "model": "RandomForest",
+  "method": "PermutationImp",
+  "metric": "planted_precision_signal region",
+  "value": 1.0
+ },
+ {
+  "model": "RandomForest",
+  "method": "PermutationImp",
+  "metric": "planted_attention_signal region",
+  "value": 0.7292586987350649
+ },
+ {
+  "model": "RandomForest",
+  "method": "Random (control)",
+  "metric": "planted_precision_signal region",
+  "value": 0.0
+ },
+ {
+  "model": "RandomForest",
+  "method": "Random (control)",
+  "metric": "planted_attention_signal region",
+  "value": 0.07546206777794447
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "(model)",
+  "metric": "planted_model_uses_bins_signal region",
+  "value": 0.4629629629629629
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "SHAP",
+  "metric": "planted_precision_signal region",
+  "value": 1.0
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "SHAP",
+  "metric": "planted_attention_signal region",
+  "value": 0.4505393517301544
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "LIME",
+  "metric": "planted_precision_signal region",
+  "value": 1.0
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "LIME",
+  "metric": "planted_attention_signal region",
+  "value": 0.37105510942963654
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Occlusion",
+  "metric": "planted_precision_signal region",
+  "value": 0.8333333333333334
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Occlusion",
+  "metric": "planted_attention_signal region",
+  "value": 0.369141511550175
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "PermutationImp",
+  "metric": "planted_precision_signal region",
+  "value": 1.0
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "PermutationImp",
+  "metric": "planted_attention_signal region",
+  "value": 0.6409562337923442
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Random (control)",
+  "metric": "planted_precision_signal region",
+  "value": 0.0
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Random (control)",
+  "metric": "planted_attention_signal region",
+  "value": 0.07546206777794447
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "(model)",
+  "metric": "planted_model_uses_bins_signal region",
+  "value": 0.3148148148148148
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "SHAP",
+  "metric": "planted_precision_signal region",
+  "value": 1.0
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "SHAP",
+  "metric": "planted_attention_signal region",
+  "value": 0.4956884401462911
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "LIME",
+  "metric": "planted_precision_signal region",
+  "value": 0.8333333333333334
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "LIME",
+  "metric": "planted_attention_signal region",
+  "value": 0.255911245686601
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Occlusion",
+  "metric": "planted_precision_signal region",
+  "value": 1.0
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Occlusion",
+  "metric": "planted_attention_signal region",
+  "value": 0.3193188509383963
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "PermutationImp",
+  "metric": "planted_precision_signal region",
+  "value": 1.0
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "PermutationImp",
+  "metric": "planted_attention_signal region",
+  "value": 0.7177048450839221
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Random (control)",
+  "metric": "planted_precision_signal region",
+  "value": 0.0
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Random (control)",
+  "metric": "planted_attention_signal region",
+  "value": 0.07546206777794447
+ },
+ {
+  "model": "LogReg",
+  "method": "(model)",
+  "metric": "planted_model_uses_bins_signal region",
+  "value": 0.6851851851851852
+ },
+ {
+  "model": "LogReg",
+  "method": "SHAP",
+  "metric": "planted_precision_signal region",
+  "value": 1.0
+ },
+ {
+  "model": "LogReg",
+  "method": "SHAP",
+  "metric": "planted_attention_signal region",
+  "value": 0.6907379593901299
+ },
+ {
+  "model": "LogReg",
+  "method": "LIME",
+  "metric": "planted_precision_signal region",
+  "value": 1.0
+ },
+ {
+  "model": "LogReg",
+  "method": "LIME",
+  "metric": "planted_attention_signal region",
+  "value": 0.2918080703910139
+ },
+ {
+  "model": "LogReg",
+  "method": "Occlusion",
+  "metric": "planted_precision_signal region",
+  "value": 1.0
+ },
+ {
+  "model": "LogReg",
+  "method": "Occlusion",
+  "metric": "planted_attention_signal region",
+  "value": 0.5153768618415229
+ },
+ {
+  "model": "LogReg",
+  "method": "PermutationImp",
+  "metric": "planted_precision_signal region",
+  "value": 0.8333333333333334
+ },
+ {
+  "model": "LogReg",
+  "method": "PermutationImp",
+  "metric": "planted_attention_signal region",
+  "value": 0.8320995219620564
+ },
+ {
+  "model": "LogReg",
+  "method": "Random (control)",
+  "metric": "planted_precision_signal region",
+  "value": 0.0
+ },
+ {
+  "model": "LogReg",
+  "method": "Random (control)",
+  "metric": "planted_attention_signal region",
+  "value": 0.07546206777794447
+ },
+ {
+  "model": "RandomForest",
+  "method": "(model)",
+  "metric": "planted_model_uses_bins_noise region",
+  "value": 0.7037037037037037
+ },
+ {
+  "model": "RandomForest",
+  "method": "SHAP",
+  "metric": "planted_precision_noise region",
+  "value": 1.0
+ },
+ {
+  "model": "RandomForest",
+  "method": "SHAP",
+  "metric": "planted_attention_noise region",
+  "value": 0.6015947830752734
+ },
+ {
+  "model": "RandomForest",
+  "method": "LIME",
+  "metric": "planted_precision_noise region",
+  "value": 1.0
+ },
+ {
+  "model": "RandomForest",
+  "method": "LIME",
+  "metric": "planted_attention_noise region",
+  "value": 0.4278092126067513
+ },
+ {
+  "model": "RandomForest",
+  "method": "Occlusion",
+  "metric": "planted_precision_noise region",
+  "value": 1.0
+ },
+ {
+  "model": "RandomForest",
+  "method": "Occlusion",
+  "metric": "planted_attention_noise region",
+  "value": 0.572666445978434
+ },
+ {
+  "model": "RandomForest",
+  "method": "PermutationImp",
+  "metric": "planted_precision_noise region",
+  "value": 1.0
+ },
+ {
+  "model": "RandomForest",
+  "method": "PermutationImp",
+  "metric": "planted_attention_noise region",
+  "value": 0.7702788905455795
+ },
+ {
+  "model": "RandomForest",
+  "method": "Random (control)",
+  "metric": "planted_precision_noise region",
+  "value": 0.0
+ },
+ {
+  "model": "RandomForest",
+  "method": "Random (control)",
+  "metric": "planted_attention_noise region",
+  "value": 0.07197276475909083
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "(model)",
+  "metric": "planted_model_uses_bins_noise region",
+  "value": 0.7407407407407408
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "SHAP",
+  "metric": "planted_precision_noise region",
+  "value": 1.0
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "SHAP",
+  "metric": "planted_attention_noise region",
+  "value": 0.559940663510373
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "LIME",
+  "metric": "planted_precision_noise region",
+  "value": 1.0
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "LIME",
+  "metric": "planted_attention_noise region",
+  "value": 0.42747299562333535
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Occlusion",
+  "metric": "planted_precision_noise region",
+  "value": 1.0
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Occlusion",
+  "metric": "planted_attention_noise region",
+  "value": 0.5062070380633811
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "PermutationImp",
+  "metric": "planted_precision_noise region",
+  "value": 1.0
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "PermutationImp",
+  "metric": "planted_attention_noise region",
+  "value": 0.687874037904795
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Random (control)",
+  "metric": "planted_precision_noise region",
+  "value": 0.0
+ },
+ {
+  "model": "ExtraTrees",
+  "method": "Random (control)",
+  "metric": "planted_attention_noise region",
+  "value": 0.07197276475909083
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "(model)",
+  "metric": "planted_model_uses_bins_noise region",
+  "value": 0.3333333333333333
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "SHAP",
+  "metric": "planted_precision_noise region",
+  "value": 0.8333333333333334
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "SHAP",
+  "metric": "planted_attention_noise region",
+  "value": 0.5060399080592984
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "LIME",
+  "metric": "planted_precision_noise region",
+  "value": 0.8333333333333334
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "LIME",
+  "metric": "planted_attention_noise region",
+  "value": 0.2606944792301234
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Occlusion",
+  "metric": "planted_precision_noise region",
+  "value": 0.8333333333333334
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Occlusion",
+  "metric": "planted_attention_noise region",
+  "value": 0.3169616389747035
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "PermutationImp",
+  "metric": "planted_precision_noise region",
+  "value": 1.0
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "PermutationImp",
+  "metric": "planted_attention_noise region",
+  "value": 0.7184838379139147
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Random (control)",
+  "metric": "planted_precision_noise region",
+  "value": 0.0
+ },
+ {
+  "model": "SVM-RBF",
+  "method": "Random (control)",
+  "metric": "planted_attention_noise region",
+  "value": 0.07197276475909083
+ },
+ {
+  "model": "LogReg",
+  "method": "(model)",
+  "metric": "planted_model_uses_bins_noise region",
+  "value": 0.6851851851851851
+ },
+ {
+  "model": "LogReg",
+  "method": "SHAP",
+  "metric": "planted_precision_noise region",
+  "value": 1.0
+ },
+ {
+  "model": "LogReg",
+  "method": "SHAP",
+  "metric": "planted_attention_noise region",
+  "value": 0.7254338921586083
+ },
+ {
+  "model": "LogReg",
+  "method": "LIME",
+  "metric": "planted_precision_noise region",
+  "value": 1.0
+ },
+ {
+  "model": "LogReg",
+  "method": "LIME",
+  "metric": "planted_attention_noise region",
+  "value": 0.30716287722375957
+ },
+ {
+  "model": "LogReg",
+  "method": "Occlusion",
+  "metric": "planted_precision_noise region",
+  "value": 1.0
+ },
+ {
+  "model": "LogReg",
+  "method": "Occlusion",
+  "metric": "planted_attention_noise region",
+  "value": 0.553819653329849
+ },
+ {
+  "model": "LogReg",
+  "method": "PermutationImp",
+  "metric": "planted_precision_noise region",
+  "value": 0.8333333333333334
+ },
+ {
+  "model": "LogReg",
+  "method": "PermutationImp",
+  "metric": "planted_attention_noise region",
+  "value": 0.844518619678515
+ },
+ {
+  "model": "LogReg",
+  "method": "Random (control)",
+  "metric": "planted_precision_noise region",
+  "value": 0.0
+ },
+ {
+  "model": "LogReg",
+  "method": "Random (control)",
+  "metric": "planted_attention_noise region",
+  "value": 0.07197276475909083
+ }
+]
