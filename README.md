@@ -53,21 +53,48 @@ Software: Python 3.12, scikit-learn 1.9.1, shap 0.54.1, lime 0.2.0.1, NumPy, pan
 A configuration cell at the top sets the run mode, the data set and the data path:
 
 - `FAST`: few samples and splits, for debugging only.
-- `FULL`: the settings used for the thesis.
+- `FULL`: the full settings, listed below. All reported results come from this mode.
+
+### FULL mode parameters
+
+| Parameter | Value |
+|---|---|
+| Blocks per file | 16 |
+| Window / range FFT | Hann window, 256 samples per chirp, 128 range bins kept |
+| Profile averaging | mean magnitude over chirps and 4 RX antennas, then dB |
+| Near zone (left out of summary statistics) | first 3 bins |
+| Noise floor | median of the last quarter of the bins |
+| Useful range | 90th percentile above noise floor by 6 dB, extended by 3 bins (porous: bins 0-82, metal: bins 0-83) |
+| Band width for grouped explanations | 4 bins |
+| Pose group | (material, distance) |
+| Test split | GroupShuffleSplit, 25 % of the groups |
+| Cross-validation | GroupKFold |
+| Accuracy comparison | 10 random grouped splits, paired t-tests |
+| Splits for explanation tests | 5 |
+| Hyperparameter search | grouped 3-fold grid search, light grid |
+| Permutation test (accuracy) | 30 label shuffles (smallest possible p = 1/31, about 0.032) |
+| Leave-one-distance-out | yes (all files of one distance form the test set) |
+| Classifiers | random forest, extra trees, SVM (RBF), logistic regression, k-NN |
+| Files explained per model and data set | 30 |
+| TreeSHAP | tree models (random forest, extra trees) |
+| KernelSHAP | SVM and logistic regression; 500 evaluations, 50 background samples |
+| LIME | 1000 perturbed samples |
+| Occlusion baseline | mean value, per bin and per band |
+| Permutation importance | 8 repeats |
+| Random control | fresh random scores per file |
+| Bootstrap for verdicts | 500 draws, 95 % interval |
+| Deletion test | top 10 % of bins removed (mean, donor-file and band baselines) |
+| Stability tests | re-run with another seed; 2 % input noise |
+| Planted signal | strengths 1, 2, 3; relative positions 0.3 and 0.7; signal and noise region; 3 seeds; tolerance of 1 bin and strict |
+| Angle analysis | groups of 7 files per (material, distance); permutation null with 400 shuffles |
+| 2-D CNN (range-Doppler maps) | 25 epochs, 3 seeds |
+| 1-D CNN (range profiles) | 150 epochs |
+| Verdict rule | PASS if lower bound of the 95 % interval of (method - random) is above 0; FAIL if the upper bound is below 0; otherwise INCONCLUSIVE |
 
 All random seeds are fixed. Features are cached on disk, so the raw files are read once. The long trust-test part saves a file per split and resumes after an interruption.
 
 ## Data
 
-The raw recordings (about 54 GB for porous and 72 GB for metal) and the feature caches are **not** in this repository because of their size. They are expected in the folders `porous/` and `metal/` next to the notebooks.
+The raw recordings (about 54 GB for porous and 72 GB for metal) and the feature caches are **not** in this repository because of their size.
 
-Data location: TODO (add the link or the contact if the data can be shared).
 
-## Notes
-
-- The two data sets were each recorded probably in one session per material, so material and session may be confounded. The thesis analyses this explicitly (noise-only bins, angle response).
-- Radar parameters (chirp bandwidth, slope, sampling rate) were not available, so the range axis is given in bins.
-
-## License and contact
-
-TODO: add a license after agreement with the supervisor. Contact: TODO.
